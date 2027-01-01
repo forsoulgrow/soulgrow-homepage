@@ -140,6 +140,25 @@ summary { display: list-item; }
   .tone-lilac { background: var(--color-lilac); }
   .tag { margin-top: auto; align-self: flex-start; font-size: 13px; font-weight: 700; border: 2px dashed var(--color-night); border-radius: 99px; padding: 4px 12px; }
 
+@media (max-width: 899px) {
+  .cg {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .cd {
+    min-height: 320px;
+    padding: 72px 28px 32px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .cd .tag {
+    margin-top: auto;
+    align-self: center;
+  }
+}
+
   /* Stories */
   .sb { background: var(--color-night); color: var(--color-cream); }
   .sb .in { display: flex; flex-direction: column; gap: 44px; }
