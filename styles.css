@@ -186,17 +186,17 @@ summary { display: list-item; }
   .in { --p: 64px; }
 }
 @container pg (max-width: 899px) {
-  .in { --p: 40px; --v: 72px; }
+  .in { --p: 28px; --v: 56px; }
   .nl { display: none; }
   .mn { display: block; }
   .hero { min-height: 0; }
-  .hm { flex-direction: column; align-items: flex-start; gap: 48px; padding: 32px 0 64px; }
-  .ht { flex: none; width: 100%; }
-  .hv { max-width: 360px; }
-  .cg { grid-template-columns: minmax(0, 440px); }
+  .hm { flex-direction: column; align-items: stretch; gap: 28px; padding: 24px 0 48px; }
+  .ht { flex: none; width: 100%; max-width: none; }
+  .hv { max-width: min(360px, 100%); align-self: center; }
+  .cg { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .pb .in { grid-template-columns: minmax(0, 1fr); gap: 24px; }
-  .fb .in { flex-direction: column; align-items: flex-start; gap: 40px; }
-  .fv { max-width: 320px; }
+  .fb .in { flex-direction: column; align-items: stretch; gap: 32px; }
+  .fv { max-width: min(320px, 100%); align-self: center; }
 }
 @container pg (max-width: 639px) {
   .in { --p: 24px; --v: 64px; }
