@@ -477,16 +477,16 @@ summary { display: list-item; }
 
 .brand img {
   width: auto;
-  height: 42px;
-  max-width: 120px;
+  height: 32px;
+  max-width: 48px;
   object-fit: contain;
   flex: none;
 }
 
 .flogo img {
   width: auto;
-  height: 58px;
-  max-width: 160px;
+  height: 40px;
+  max-width: 64px;
   object-fit: contain;
   flex: none;
 }
