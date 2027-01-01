@@ -142,20 +142,42 @@ summary { display: list-item; }
 
 @media (max-width: 899px) {
   .cg {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 24px;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 24px !important;
+    width: 100%;
+  }
+
+  .cw {
+    display: flex !important;
+    justify-content: center;
+    width: 100%;
+    min-width: 0;
   }
 
   .cd {
-    min-height: 320px;
-    padding: 72px 28px 32px;
-    align-items: center;
-    text-align: center;
+    width: 100% !important;
+    max-width: 540px;
+    min-height: 300px;
+    padding: 64px 24px 32px !important;
+    border-radius: 999px 999px 20px 20px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    gap: 12px;
+    overflow-wrap: anywhere;
+  }
+
+  .cd h3,
+  .cd p {
+    max-width: 36ch;
+    margin-inline: auto;
   }
 
   .cd .tag {
     margin-top: auto;
-    align-self: center;
+    align-self: center !important;
   }
 }
 
