@@ -502,3 +502,13 @@ summary { display: list-item; }
     max-width: 64px;
   }
 }
+
+header,
+.header {
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.brand {
+  padding-block: 4px;
+}
